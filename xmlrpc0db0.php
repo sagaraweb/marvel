@@ -2,13 +2,13 @@
 	<service>
 		<engineName>WordPress</engineName>
 		<engineLink>https://wordpress.org/</engineLink>
-		<homePageLink>https://sagara-web.github.io/MARBEL</homePageLink>
+		<homePageLink>https://sagaraweb.github.io/marbel</homePageLink>
 		<apis>
-			<api name="WordPress" blogID="1" preferred="true" apiLink="https://sagara-web.github.io/MARBEL/xmlrpc.php" />
-			<api name="Movable Type" blogID="1" preferred="false" apiLink="https://sagara-web.github.io/MARBEL/xmlrpc.php" />
-			<api name="MetaWeblog" blogID="1" preferred="false" apiLink="https://sagara-web.github.io/MARBEL/xmlrpc.php" />
-			<api name="Blogger" blogID="1" preferred="false" apiLink="https://sagara-web.github.io/MARBEL/xmlrpc.php" />
-				<api name="WP-API" blogID="1" preferred="false" apiLink="https://sagara-web.github.io/MARBEL/wp-json/" />
+			<api name="WordPress" blogID="1" preferred="true" apiLink="https://sagaraweb.github.io/marbel/xmlrpc.php" />
+			<api name="Movable Type" blogID="1" preferred="false" apiLink="https://sagaraweb.github.io/marbel/xmlrpc.php" />
+			<api name="MetaWeblog" blogID="1" preferred="false" apiLink="https://sagaraweb.github.io/marbel/xmlrpc.php" />
+			<api name="Blogger" blogID="1" preferred="false" apiLink="https://sagaraweb.github.io/marbel/xmlrpc.php" />
+				<api name="WP-API" blogID="1" preferred="false" apiLink="https://sagaraweb.github.io/marbel/wp-json/" />
 			</apis>
 	</service>
 </rsd>
