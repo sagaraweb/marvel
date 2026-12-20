@@ -688,22 +688,25 @@ var e="script#wp-emoji-settings",t=document.querySelector(e);if(!(t instanceof H
 //# sourceURL=https://sagaraweb.github.io/MARBEL/wp-includes/js/wp-emoji-loader.min.js
 </script>
 <script>
-document.addEventListener('DOMContentLoaded', function () {
-  const openBtn = document.querySelector('.wp-block-navigation__responsive-container-open');
-  const closeBtn = document.querySelector('.wp-block-navigation__responsive-container-close');
-  const container = document.querySelector('.wp-block-navigation__responsive-container');
-  if (!openBtn || !container) return;
+document.addEventListener('click', function (e) {
+  const openBtn = e.target.closest('.wp-block-navigation__responsive-container-open');
+  if (openBtn) {
+    const nav = openBtn.closest('.wp-block-navigation') || document;
+    const container = nav.querySelector('.wp-block-navigation__responsive-container');
+    if (container) {
+      container.classList.add('is-menu-open', 'has-modal-open');
+      container.setAttribute('aria-hidden', 'false');
+    }
+    return;
+  }
 
-  openBtn.addEventListener('click', function () {
-    container.classList.add('is-menu-open', 'has-modal-open');
-    container.setAttribute('aria-hidden', 'false');
-  });
-
+  const closeBtn = e.target.closest('.wp-block-navigation__responsive-container-close');
   if (closeBtn) {
-    closeBtn.addEventListener('click', function () {
+    const container = closeBtn.closest('.wp-block-navigation__responsive-container');
+    if (container) {
       container.classList.remove('is-menu-open', 'has-modal-open');
       container.setAttribute('aria-hidden', 'true');
-    });
+    }
   }
 });
 </script>
